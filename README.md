@@ -4,7 +4,7 @@
 
 ### CYBERSECURITY • SOFTWARE DEVELOPMENT • SECURITY
 
-<img src="./assets/nyx404-dashboard.gif" width="100%" alt="NYX404 Cybersecurity Dashboard"/>
+<img src="./nyx404-dashboard.gif" width="100%" alt="NYX404 Cybersecurity Dashboard"/>
 
 <br>
 
