@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 264" width="860" height="264" role="img" aria-label="NYX404 Cybersecurity Operations Matrix">
+  <defs>
+    <linearGradient id="topBarRed" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FF2E4C"/>
+      <stop offset="100%" stop-color="#FF2E4C" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="topBarGreen" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00FF9C"/>
+      <stop offset="100%" stop-color="#00FF9C" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <style>
+    .mono { font-family: 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+    .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+    .idx { fill: #FF2E4C; font-size: 11px; font-weight: 700; letter-spacing: 1px; }
+    .idx-g { fill: #00FF9C; font-size: 11px; font-weight: 700; letter-spacing: 1px; }
+    .title { fill: #F0F6FC; font-size: 15px; font-weight: 700; }
+    .item { fill: #9DA7B3; font-size: 12px; }
+    .tag { fill: #E6EDF3; font-size: 10.5px; font-weight: 600; }
+  </style>
+
+  <!-- Card 01: Web AppSec -->
+  <rect x="4" y="4" width="418" height="122" rx="10" fill="#0D1117" stroke="#262C36" stroke-width="1.2"/>
+  <rect x="4" y="4" width="160" height="2.5" rx="1.2" fill="url(#topBarRed)"/>
+  <circle cx="24" cy="26" r="4" fill="#FF2E4C">
+    <animate attributeName="opacity" values="1;0.35;1" dur="2.2s" repeatCount="indefinite"/>
+  </circle>
+  <text x="36" y="30" class="mono idx">01 // OFFENSIVE &amp; WEB APPSEC</text>
+  <text x="20" y="54" class="sans title">Web Application Security</text>
+  <text x="20" y="77" class="mono item">▸ OWASP Top 10 vectors, XSS, SQLi &amp; SSRF analysis</text>
+  <text x="20" y="96" class="mono item">▸ Auth flows, JWT/Session security &amp; HTTP/TLS</text>
+  <text x="20" y="115" class="mono item">▸ Automated surface mapping &amp; payload testing</text>
+
+  <!-- Card 02: Network & Infra Recon -->
+  <rect x="438" y="4" width="418" height="122" rx="10" fill="#0D1117" stroke="#262C36" stroke-width="1.2"/>
+  <rect x="438" y="4" width="160" height="2.5" rx="1.2" fill="url(#topBarGreen)"/>
+  <circle cx="458" cy="26" r="4" fill="#00FF9C">
+    <animate attributeName="opacity" values="0.35;1;0.35" dur="2.2s" repeatCount="indefinite"/>
+  </circle>
+  <text x="470" y="30" class="mono idx-g">02 // NETWORK &amp; INFRA RECON</text>
+  <text x="454" y="54" class="sans title">Infrastructure &amp; Origin Analysis</text>
+  <text x="454" y="77" class="mono item">▸ TCP/UDP socket probing, DNS &amp; routing internals</text>
+  <text x="454" y="96" class="mono item">▸ CDN / WAF bypass &amp; Cloudflare origin discovery</text>
+  <text x="454" y="115" class="mono item">▸ Linux networking, firewall rules &amp; packet flow</text>
+
+  <!-- Card 03: Security Tooling -->
+  <rect x="4" y="138" width="418" height="122" rx="10" fill="#0D1117" stroke="#262C36" stroke-width="1.2"/>
+  <rect x="4" y="138" width="160" height="2.5" rx="1.2" fill="url(#topBarGreen)"/>
+  <circle cx="24" cy="160" r="4" fill="#00FF9C">
+    <animate attributeName="opacity" values="1;0.35;1" dur="2.5s" repeatCount="indefinite"/>
+  </circle>
+  <text x="36" y="164" class="mono idx-g">03 // SECURITY TOOL DEVELOPMENT</text>
+  <text x="20" y="188" class="sans title">Custom Scanners &amp; OSINT Automation</text>
+  <text x="20" y="211" class="mono item">▸ High-speed native scanning engines in C++</text>
+  <text x="20" y="230" class="mono item">▸ Python OSINT, recon &amp; vulnerability scripts</text>
+  <text x="20" y="249" class="mono item">▸ Concurrent CLI tooling for rapid triage</text>
+
+  <!-- Card 04: Defensive Engineering -->
+  <rect x="438" y="138" width="418" height="122" rx="10" fill="#0D1117" stroke="#262C36" stroke-width="1.2"/>
+  <rect x="438" y="138" width="160" height="2.5" rx="1.2" fill="url(#topBarRed)"/>
+  <circle cx="458" cy="160" r="4" fill="#FF2E4C">
+    <animate attributeName="opacity" values="0.35;1;0.35" dur="2.5s" repeatCount="indefinite"/>
+  </circle>
+  <text x="470" y="164" class="mono idx">04 // DEFENSIVE &amp; SECURE ENGINEERING</text>
+  <text x="454" y="188" class="sans title">Hardening &amp; Secure Architecture</text>
+  <text x="454" y="211" class="mono item">▸ Threat modeling &amp; attack-surface reduction</text>
+  <text x="454" y="230" class="mono item">▸ Secure Full-Stack coding (TS / React / Node)</text>
+  <text x="454" y="249" class="mono item">▸ Containerized labs with Docker &amp; Linux</text>
+</svg>

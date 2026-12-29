@@ -1,0 +1,118 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 310" width="860" height="310" role="img" aria-label="NYX404 Cybersecurity Terminal Profile">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B0D10"/>
+      <stop offset="100%" stop-color="#10141B"/>
+    </linearGradient>
+    <linearGradient id="scanSweep" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FF2E4C" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#FF2E4C" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#00FF9C" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="radarSweep" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#00FF9C" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#00FF9C" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="cardClip">
+      <rect x="1" y="1" width="858" height="308" rx="14"/>
+    </clipPath>
+  </defs>
+
+  <style>
+    .mono { font-family: 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+    .dim { fill: #7D8590; font-size: 12px; }
+    .key { fill: #FF2E4C; font-size: 12.5px; font-weight: 700; }
+    .val { fill: #E6EDF3; font-size: 12.5px; }
+    .prompt { fill: #00FF9C; font-size: 13px; font-weight: 700; }
+    .cmd { fill: #FFFFFF; font-size: 13px; }
+    .hud-title { fill: #FF2E4C; font-size: 11.5px; font-weight: 700; letter-spacing: 1.5px; }
+    .hud-text { fill: #9DA7B3; font-size: 11px; }
+    .hud-val { fill: #00FF9C; font-size: 11px; font-weight: 700; }
+  </style>
+
+  <!-- Main Window -->
+  <rect x="1" y="1" width="858" height="308" rx="14" fill="url(#bgGrad)" stroke="#262C36" stroke-width="1.5"/>
+
+  <!-- Subtle Grid Overlay -->
+  <g clip-path="url(#cardClip)" opacity="0.06">
+    <path d="M0 70 H860 M0 110 H860 M0 150 H860 M0 190 H860 M0 230 H860 M0 270 H860" stroke="#8B949E" stroke-width="1"/>
+    <path d="M120 40 V310 M240 40 V310 M360 40 V310 M480 40 V310 M600 40 V310 M720 40 V310" stroke="#8B949E" stroke-width="1"/>
+  </g>
+
+  <!-- Title Bar -->
+  <path d="M 1 15 Q 1 1 15 1 L 845 1 Q 859 1 859 15 L 859 42 L 1 42 Z" fill="#131820"/>
+  <line x1="1" y1="42" x2="859" y2="42" stroke="#262C36" stroke-width="1"/>
+
+  <!-- Animated Accent Line -->
+  <rect x="14" y="41" width="220" height="2" fill="url(#scanSweep)">
+    <animate attributeName="x" values="-220;860" dur="4.5s" repeatCount="indefinite"/>
+  </rect>
+
+  <!-- Traffic Lights -->
+  <circle cx="24" cy="21" r="6" fill="#FF5F56"/>
+  <circle cx="44" cy="21" r="6" fill="#FFBD2E"/>
+  <circle cx="64" cy="21" r="6" fill="#27C93F"/>
+
+  <!-- Window Title -->
+  <text x="415" y="25" text-anchor="middle" class="mono dim">nyx404@sec-ops: ~/nyx404.sys</text>
+
+  <!-- Status Pill -->
+  <rect x="716" y="10" width="126" height="22" rx="11" fill="#0D1F17" stroke="#00FF9C" stroke-opacity="0.45"/>
+  <circle cx="731" cy="21" r="3.5" fill="#00FF9C">
+    <animate attributeName="opacity" values="1;0.25;1" dur="1.6s" repeatCount="indefinite"/>
+  </circle>
+  <text x="742" y="25" class="mono hud-val">ONLINE // SEC</text>
+
+  <!-- Left Terminal Pane -->
+  <text x="26" y="72" class="mono prompt">┌─[nyx404@sec-lab]─[~]</text>
+  <text x="26" y="94" class="mono prompt">└─$ <tspan class="cmd">./nyx404 --profile --mode=cybersec</tspan></text>
+
+  <line x1="26" y1="108" x2="536" y2="108" stroke="#21262D" stroke-width="1" stroke-dasharray="4 4"/>
+
+  <text x="26" y="132" class="mono key">HANDLE      <tspan fill="#484F58">::</tspan> <tspan class="val">NYX404  (@nyx404exe)</tspan></text>
+  <text x="26" y="156" class="mono key">ROLE        <tspan fill="#484F58">::</tspan> <tspan class="val">Cybersecurity Researcher &amp; Tool Dev</tspan></text>
+  <text x="26" y="180" class="mono key">LOCATION    <tspan fill="#484F58">::</tspan> <tspan class="val">Sri Lanka  //  UTC+05:30</tspan></text>
+  <text x="26" y="204" class="mono key">OPERATIONS  <tspan fill="#484F58">::</tspan> <tspan class="val">Web AppSec • Network Recon • OSINT</tspan></text>
+  <text x="26" y="228" class="mono key">ENVIRONMENT <tspan fill="#484F58">::</tspan> <tspan class="val">Linux (Kali / Ubuntu)  |  Windows</tspan></text>
+  <text x="26" y="252" class="mono key">DOCTRINE    <tspan fill="#484F58">::</tspan> <tspan fill="#00FF9C" font-size="12.5">Think like an attacker. Defend like an engineer.</tspan></text>
+
+  <text x="26" y="284" class="mono prompt">└─$</text>
+  <rect x="62" y="271" width="9" height="16" rx="1" fill="#00FF9C">
+    <animate attributeName="opacity" values="1;0;1" dur="1.05s" repeatCount="indefinite"/>
+  </rect>
+
+  <!-- Right Radar / Telemetry HUD -->
+  <rect x="562" y="58" width="276" height="232" rx="10" fill="#0D1117" stroke="#262C36" stroke-width="1"/>
+  <text x="580" y="80" class="mono hud-title">// THREAT LAB TELEMETRY</text>
+  <line x1="580" y1="90" x2="820" y2="90" stroke="#21262D" stroke-width="1"/>
+
+  <!-- Radar Rings -->
+  <g transform="translate(700, 158)">
+    <circle cx="0" cy="0" r="52" fill="#09110E" stroke="#1E352B" stroke-width="1"/>
+    <circle cx="0" cy="0" r="36" fill="none" stroke="#1E352B" stroke-width="1" stroke-dasharray="3 3"/>
+    <circle cx="0" cy="0" r="20" fill="none" stroke="#1E352B" stroke-width="1"/>
+    <line x1="-52" y1="0" x2="52" y2="0" stroke="#1E352B" stroke-width="1"/>
+    <line x1="0" y1="-52" x2="0" y2="52" stroke="#1E352B" stroke-width="1"/>
+
+    <!-- Rotating Sweep Sector -->
+    <g>
+      <path d="M 0 0 L 0 -52 A 52 52 0 0 1 45 -26 Z" fill="url(#radarSweep)"/>
+      <line x1="0" y1="0" x2="0" y2="-52" stroke="#00FF9C" stroke-width="1.5" stroke-opacity="0.9"/>
+      <animateTransform attributeName="transform" type="rotate" from="0 0 0" to="360 0 0" dur="4s" repeatCount="indefinite"/>
+    </g>
+
+    <!-- Target Blips -->
+    <circle cx="22" cy="-18" r="3" fill="#FF2E4C">
+      <animate attributeName="opacity" values="0.2;1;0.2" dur="2s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="-26" cy="14" r="2.5" fill="#00FF9C">
+      <animate attributeName="opacity" values="1;0.2;1" dur="2.6s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="0" cy="0" r="3" fill="#FFFFFF"/>
+  </g>
+
+  <!-- Telemetry Metadata -->
+  <text x="580" y="234" class="mono hud-text">ENGINE  : <tspan class="hud-val">PYTHON • C++ • TS</tspan></text>
+  <text x="580" y="253" class="mono hud-text">FOCUS   : <tspan fill="#E6EDF3">SCANNERS • RECON • APPSEC</tspan></text>
+  <text x="580" y="272" class="mono hud-text">SCOPE   : <tspan fill="#FF2E4C" font-weight="700">AUTHORIZED LABS ONLY</tspan></text>
+</svg>

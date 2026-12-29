@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 116" width="860" height="116" role="img" aria-label="NYX404 Final Transmission">
+  <defs>
+    <linearGradient id="pulseGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FF2E4C" stop-opacity="0.1"/>
+      <stop offset="50%" stop-color="#FF2E4C" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#00FF9C" stop-opacity="0.8"/>
+    </linearGradient>
+  </defs>
+
+  <style>
+    .mono { font-family: 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+    .hdr { fill: #FF2E4C; font-size: 11px; font-weight: 700; letter-spacing: 2.5px; }
+    .quote { fill: #F0F6FC; font-size: 12px; font-weight: 700; letter-spacing: 0.3px; }
+    .sub { fill: #00FF9C; font-size: 11px; }
+  </style>
+
+  <rect x="1" y="1" width="858" height="114" rx="12" fill="#0B0D10" stroke="#262C36" stroke-width="1.2"/>
+
+  <!-- Corner Brackets -->
+  <path d="M 120 22 L 106 22 L 106 94 L 120 94" fill="none" stroke="#FF2E4C" stroke-width="2"/>
+  <path d="M 740 22 L 754 22 L 754 94 L 740 94" fill="none" stroke="#FF2E4C" stroke-width="2"/>
+
+  <!-- Left & Right Pulse Lines -->
+  <polyline points="16,58 34,58 42,42 50,76 58,34 66,72 74,58 94,58" fill="none" stroke="url(#pulseGrad)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+    <animate attributeName="opacity" values="0.45;1;0.45" dur="2s" repeatCount="indefinite"/>
+  </polyline>
+  <polyline points="766,58 784,58 792,42 800,76 808,34 816,72 824,58 844,58" fill="none" stroke="url(#pulseGrad)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+    <animate attributeName="opacity" values="0.45;1;0.45" dur="2s" repeatCount="indefinite"/>
+  </polyline>
+
+  <!-- Centered Transmission -->
+  <text x="430" y="34" text-anchor="middle" class="mono hdr">// FINAL TRANSMISSION</text>
+  <text x="430" y="61" text-anchor="middle" class="mono quote">THINK LIKE AN ATTACKER. BUILD LIKE A DEVELOPER. DEFEND LIKE AN ENGINEER.</text>
+  <text x="430" y="86" text-anchor="middle" class="mono sub">&gt; SYS.STATUS: ONLINE  //  KEEP LEARNING • KEEP BUILDING • KEEP SECURING</text>
+</svg>
