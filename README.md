@@ -16,11 +16,6 @@
 [![TikTok](https://img.shields.io/badge/TikTok-P4NDA__DEV-0B0D10?style=for-the-badge&logo=tiktok&logoColor=00FF9C)](https://www.tiktok.com/@p4nda_dev)
 ![Profile Views](https://komarev.com/ghpvc/?username=nyx404exe&label=TRAFFIC&color=FF2E4C&style=for-the-badge)
 
-<br/><br/>
-
-<!-- LIVE DASHBOARD SHOWCASE -->
-<img src="./nyx404-dashboard.gif" width="100%" alt="NYX404 Cybersecurity Dashboard"/>
-
 </div>
 
 ---
